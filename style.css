@@ -60,3 +60,18 @@ button{font:inherit;font-weight:700;padding:10px 22px;border-radius:28px;border:
 @media(prefers-reduced-motion:reduce){.dots i{animation:none}}
 #log>*{scroll-margin-bottom:110px}
 .msg.wide{max-width:100%;width:100%}.msg.wide .bub{flex:1}.bub .cards{margin:8px 0}.bub .cards .card{background:var(--bg)}
+
+#how{background:var(--card);border:3px solid var(--line);border-radius:24px;padding:18px;max-width:760px;width:100%;margin-top:6vh}
+#how[hidden]{display:none}
+#how h2{margin:0 0 8px}.how3{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.how3 li{background:var(--bg);border-radius:16px;padding:12px;text-align:center;font-weight:700}.how3 span{display:block;font-size:2rem}
+.doc{position:relative;border:3px solid var(--ink);border-radius:8px;background:#fff;color:#222;padding:10px 12px;margin:8px 0;overflow:hidden;max-width:560px}
+.doc .wm{position:absolute;inset:0;display:grid;place-items:center;font-size:4rem;font-weight:900;color:rgba(200,0,0,.14);transform:rotate(-14deg);pointer-events:none}
+.doc .dt{margin:0 0 6px;font-weight:700;font-size:.95rem;border-bottom:2px solid #222;padding-bottom:4px}
+.df{display:grid;grid-template-columns:1fr 1fr;gap:6px}.doc small{display:block;font-size:.72rem;color:#555}.doc b{font-size:1rem;display:block}
+.df>div,.dk>div{border:1.5px solid #888;padding:4px 8px;border-radius:4px}
+.dk{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.hi{background:#fff6c4;border-color:#c99a00!important}.hi em{display:block;font-style:normal;font-weight:700;font-size:.82rem;color:#7a5200}
+.links{list-style:none;margin:6px 0;padding:0;display:grid;gap:8px}
+.links a{display:block;font-weight:700;color:var(--accent);padding:10px 14px;border:3px solid var(--line);border-radius:14px;text-decoration:underline;background:var(--bg)}
+.links a:hover{border-color:var(--accent)}.links .ext{font-weight:400;font-size:.8rem;color:var(--ink)}.links small{display:block;font-size:.8rem;opacity:.85;margin:2px 0 0 14px}
+@media(max-width:560px){.how3,.df,.dk{grid-template-columns:1fr}}

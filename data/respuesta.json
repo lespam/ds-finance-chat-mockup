@@ -1,6 +1,11 @@
 {
   "pregunta": "¿Cuál forma uso para pagar mis impuestos, la 1099 o la W-2?",
   "nota": "Respuesta de ejemplo para Estados Unidos. Es información general, no consejo de impuestos.",
+  "confirmar": {
+    "texto": "Entendí: quieres saber qué forma de impuestos usas. ¿Es así?",
+    "si": "inicio",
+    "no": "otra"
+  },
   "inicio": {
     "mensajes": [
       {
@@ -11,51 +16,6 @@
       },
       {
         "texto": "Las dos se usan en abril, en la forma 1040."
-      },
-      {
-        "texto": "Mira la diferencia:",
-        "tarjetas": [
-          {
-            "nombre": "Tengo un jefe",
-            "forma": "Forma W-2",
-            "img": "img/paso2.jpg",
-            "alt": "Trabajador que recibe su sueldo con los impuestos ya apartados.",
-            "filas": [
-              [
-                "🏢",
-                "Mi jefe me paga"
-              ],
-              [
-                "✂️",
-                "Mi jefe aparta los impuestos"
-              ],
-              [
-                "📬",
-                "Me llega en enero"
-              ]
-            ]
-          },
-          {
-            "nombre": "Trabajo por mi cuenta",
-            "forma": "Forma 1099",
-            "img": "img/paso3.jpg",
-            "alt": "Persona que aparta monedas para sus impuestos.",
-            "filas": [
-              [
-                "🧑‍🔧",
-                "Yo soy mi jefe"
-              ],
-              [
-                "🫙",
-                "Yo aparto los impuestos"
-              ],
-              [
-                "📬",
-                "Me llega en enero"
-              ]
-            ]
-          }
-        ]
       }
     ],
     "pregunta": "Para ayudarte mejor: ¿tú tienes jefe o trabajas por tu cuenta?",
@@ -71,10 +31,73 @@
       [
         "Las dos cosas",
         "ambos"
+      ],
+      [
+        "Ver la comparación",
+        "comparar"
       ]
     ]
   },
   "nodos": {
+    "comparar": {
+      "mensajes": [
+        {
+          "texto": "Mira la diferencia:",
+          "tarjetas": [
+            {
+              "nombre": "Tengo un jefe",
+              "forma": "Forma W-2",
+              "img": "img/paso2.jpg",
+              "alt": "Trabajador que recibe su sueldo con los impuestos ya apartados.",
+              "filas": [
+                [
+                  "🏢",
+                  "Mi jefe me paga"
+                ],
+                [
+                  "✂️",
+                  "Mi jefe aparta los impuestos"
+                ],
+                [
+                  "📬",
+                  "Me llega en enero"
+                ]
+              ]
+            },
+            {
+              "nombre": "Trabajo por mi cuenta",
+              "forma": "Forma 1099",
+              "img": "img/paso3.jpg",
+              "alt": "Persona que aparta monedas para sus impuestos.",
+              "filas": [
+                [
+                  "🧑‍🔧",
+                  "Yo soy mi jefe"
+                ],
+                [
+                  "🫙",
+                  "Yo aparto los impuestos"
+                ],
+                [
+                  "📬",
+                  "Me llega en enero"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "opciones": [
+        [
+          "Tengo jefe",
+          "jefe"
+        ],
+        [
+          "Trabajo por mi cuenta",
+          "propio"
+        ]
+      ]
+    },
     "jefe": {
       "mensajes": [
         {
@@ -84,20 +107,50 @@
           "etiqueta": "Forma W-2"
         },
         {
-          "texto": "Tu jefe ya apartó una parte de tu sueldo para los impuestos."
+          "texto": "Tu jefe ya apartó una parte de tu sueldo para los impuestos. La forma te llega en enero."
         },
         {
-          "texto": "La forma te llega en enero."
+          "texto": "Así se ve una W-2. Los datos son inventados:",
+          "doc": "w2"
+        },
+        {
+          "texto": "Tú no llenas la W-2. La llena tu jefe. Lo que tú llenas es la forma 1040. Aquí está en el sitio oficial del IRS:",
+          "links": [
+            {
+              "texto": "Llenar la forma 1040 gratis en línea (IRS Free File)",
+              "url": "https://www.irs.gov/e-file-do-your-taxes-for-free",
+              "nota": "Aquí se llena tu declaración"
+            },
+            {
+              "texto": "Forma 1040 en PDF, para imprimir y llenar a mano",
+              "url": "https://www.irs.gov/pub/irs-pdf/f1040.pdf",
+              "nota": "Descarga directa"
+            },
+            {
+              "texto": "Ayuda gratis para llenar tu forma (VITA)",
+              "url": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+              "nota": "Si ganas poco, personas voluntarias te ayudan"
+            },
+            {
+              "texto": "Ver la W-2 en el sitio del IRS",
+              "url": "https://www.irs.gov/forms-pubs/about-form-w-2",
+              "nota": "Solo para conocerla"
+            }
+          ]
         }
       ],
       "opciones": [
         [
-          "¿Cuándo presento la forma 1040?",
-          "abril"
+          "👍 Quedó claro",
+          "gracias"
         ],
         [
-          "¿Y si trabajo por mi cuenta?",
-          "propio"
+          "Explícalo más fácil",
+          "facil"
+        ],
+        [
+          "¿Cuándo presento la forma 1040?",
+          "abril"
         ]
       ]
     },
@@ -110,20 +163,60 @@
           "etiqueta": "Forma 1099"
         },
         {
-          "texto": "Nadie aparta impuestos por ti. Tú guardas una parte de cada pago."
+          "texto": "Nadie aparta impuestos por ti. Tú guardas una parte de cada pago. La forma te llega en enero."
         },
         {
-          "texto": "La forma te llega en enero."
+          "texto": "Así se ve una 1099-NEC. Los datos son inventados:",
+          "doc": "1099"
+        },
+        {
+          "texto": "Tú no llenas la 1099. La llena quien te pagó. Lo que tú llenas es la forma 1040, con sus anexos. Aquí están en el sitio oficial del IRS:",
+          "links": [
+            {
+              "texto": "Llenar la forma 1040 gratis en línea (IRS Free File)",
+              "url": "https://www.irs.gov/e-file-do-your-taxes-for-free",
+              "nota": "Aquí se llena tu declaración"
+            },
+            {
+              "texto": "Forma 1040 en PDF, para imprimir y llenar a mano",
+              "url": "https://www.irs.gov/pub/irs-pdf/f1040.pdf",
+              "nota": "Descarga directa"
+            },
+            {
+              "texto": "Anexo C en PDF (ingresos de tu negocio)",
+              "url": "https://www.irs.gov/pub/irs-pdf/f1040sc.pdf",
+              "nota": "Se llena junto con la 1040"
+            },
+            {
+              "texto": "Anexo SE en PDF (impuesto de trabajo por cuenta propia)",
+              "url": "https://www.irs.gov/pub/irs-pdf/f1040sse.pdf",
+              "nota": "Se llena junto con la 1040"
+            },
+            {
+              "texto": "Forma 1040-ES en PDF (pagos de impuestos durante el año)",
+              "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf",
+              "nota": "Para ir pagando antes de abril"
+            },
+            {
+              "texto": "Ayuda gratis para llenar tu forma (VITA)",
+              "url": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+              "nota": "Si ganas poco, personas voluntarias te ayudan"
+            }
+          ]
         }
       ],
       "opciones": [
         [
-          "¿Cuánto debo apartar?",
-          "apartar"
+          "👍 Quedó claro",
+          "gracias"
         ],
         [
-          "¿Cuándo presento la forma 1040?",
-          "abril"
+          "Explícalo más fácil",
+          "facil"
+        ],
+        [
+          "¿Cuánto debo apartar?",
+          "apartar"
         ]
       ]
     },
@@ -136,20 +229,40 @@
           "etiqueta": "Forma 1040"
         },
         {
-          "texto": "Todo el dinero se anota junto en la forma 1040."
+          "texto": "Todo el dinero se anota junto en la forma 1040. Guarda una parte de lo que ganas por tu cuenta."
         },
         {
-          "texto": "Guarda una parte de lo que ganas por tu cuenta."
+          "texto": "Aquí puedes llenar la forma 1040 en el sitio oficial del IRS:",
+          "links": [
+            {
+              "texto": "Llenar la forma 1040 gratis en línea (IRS Free File)",
+              "url": "https://www.irs.gov/e-file-do-your-taxes-for-free",
+              "nota": "Aquí se llena tu declaración"
+            },
+            {
+              "texto": "Forma 1040 en PDF, para imprimir y llenar a mano",
+              "url": "https://www.irs.gov/pub/irs-pdf/f1040.pdf",
+              "nota": "Descarga directa"
+            }
+          ]
         }
       ],
       "opciones": [
         [
-          "¿Cuándo presento la forma 1040?",
-          "abril"
+          "👍 Quedó claro",
+          "gracias"
         ],
         [
-          "¿Cuánto debo apartar?",
-          "apartar"
+          "Explícalo más fácil",
+          "facil"
+        ],
+        [
+          "Ver ejemplo de W-2",
+          "jefe"
+        ],
+        [
+          "Ver ejemplo de 1099",
+          "propio"
         ]
       ]
     },
@@ -163,9 +276,37 @@
         },
         {
           "texto": "Ahí dices cuánto ganaste y pagas lo que falte."
+        },
+        {
+          "texto": "Aquí se llena:",
+          "links": [
+            {
+              "texto": "Llenar la forma 1040 gratis en línea (IRS Free File)",
+              "url": "https://www.irs.gov/e-file-do-your-taxes-for-free",
+              "nota": "Aquí se llena tu declaración"
+            },
+            {
+              "texto": "Forma 1040 en PDF, para imprimir y llenar a mano",
+              "url": "https://www.irs.gov/pub/irs-pdf/f1040.pdf",
+              "nota": "Descarga directa"
+            },
+            {
+              "texto": "Página de la forma 1040 (en español)",
+              "url": "https://www.irs.gov/es/forms-pubs/about-form-1040",
+              "nota": "Explicación del IRS"
+            }
+          ]
         }
       ],
       "opciones": [
+        [
+          "👍 Quedó claro",
+          "gracias"
+        ],
+        [
+          "Explícalo más fácil",
+          "facil"
+        ],
         [
           "Tengo jefe",
           "jefe"
@@ -186,6 +327,40 @@
           "img": "img/paso3.jpg",
           "alt": "Persona que guarda monedas en un frasco.",
           "etiqueta": "Un frasco para impuestos"
+        },
+        {
+          "texto": "Para pagar durante el año, el IRS tiene esta forma:",
+          "links": [
+            {
+              "texto": "Forma 1040-ES en PDF",
+              "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf",
+              "nota": "Pagos de impuestos durante el año"
+            }
+          ]
+        }
+      ],
+      "opciones": [
+        [
+          "👍 Quedó claro",
+          "gracias"
+        ],
+        [
+          "Explícalo más fácil",
+          "facil"
+        ],
+        [
+          "¿Cuándo presento la forma 1040?",
+          "abril"
+        ]
+      ]
+    },
+    "facil": {
+      "mensajes": [
+        {
+          "texto": "Más fácil: con jefe, tu jefe paga tus impuestos por adelantado. Por tu cuenta, tú los pagas."
+        },
+        {
+          "texto": "En abril, todos llenan la forma 1040."
         }
       ],
       "opciones": [
@@ -194,8 +369,38 @@
           "jefe"
         ],
         [
-          "¿Cuándo presento la forma 1040?",
-          "abril"
+          "Trabajo por mi cuenta",
+          "propio"
+        ],
+        [
+          "👍 Quedó claro",
+          "gracias"
+        ]
+      ]
+    },
+    "gracias": {
+      "mensajes": [
+        {
+          "texto": "¡Qué bueno! Aquí estoy si tienes otra pregunta."
+        }
+      ],
+      "opciones": [
+        [
+          "Hacer otra pregunta",
+          "nueva"
+        ]
+      ]
+    },
+    "otra": {
+      "mensajes": [
+        {
+          "texto": "Gracias por avisar. Cuéntame de nuevo, con otras palabras, qué quieres saber."
+        }
+      ],
+      "opciones": [
+        [
+          "Hacer otra pregunta",
+          "nueva"
         ]
       ]
     }
