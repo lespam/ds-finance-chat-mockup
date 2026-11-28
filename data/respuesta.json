@@ -1,9 +1,10 @@
 {
-  "pregunta": "¿Cómo empiezo a ahorrar si gano poco?",
+  "pregunta": "¿Cuál forma uso para pagar mis impuestos, la 1099 o la W-2?",
   "pasos": [
-    {"titulo": "Paso 1: Mira a dónde va tu dinero", "texto": "Anota lo que entra y lo que sale durante una semana. No juzgues. Solo mira.", "img": "img/paso1.svg", "alt": "Una persona anota sus gastos en un cuaderno."},
-    {"titulo": "Paso 2: Guarda un poquito primero", "texto": "Separa una cantidad pequeña apenas recibas tu pago. Aunque sea poco, crea el hábito.", "img": "img/paso2.svg", "alt": "Una alcancía recibe una moneda."},
-    {"titulo": "Paso 3: Ponle un nombre a tu meta", "texto": "Un fondo de emergencia, un viaje, un estudio. Una meta con nombre es más fácil de cumplir.", "img": "img/paso3.svg", "alt": "Una flecha llega a una estrella."}
+    {"titulo": "Paso 1: Ninguna sirve para pagar", "texto": "La W-2 y la 1099 no son para pagar. Solo dicen cuánto dinero ganaste en el año.", "img": "img/paso1.svg", "alt": "Una hoja de papel con una cantidad de dinero."},
+    {"titulo": "Paso 2: ¿Tienes un jefe? Recibes la W-2", "texto": "Con la W-2 eres empleado. Tu jefe ya separó parte de tu sueldo para impuestos.", "img": "img/paso2.svg", "alt": "Un trabajador recibe su sueldo con una parte apartada."},
+    {"titulo": "Paso 3: ¿Trabajas por tu cuenta? Recibes la 1099", "texto": "Con la 1099 nadie aparta impuestos por ti. Tú debes guardar una parte y pagarla.", "img": "img/paso3.svg", "alt": "Una persona guarda monedas en un sobre para impuestos."},
+    {"titulo": "Paso 4: Todos presentan la forma 1040", "texto": "En abril se usa la forma 1040 para declarar tus ingresos y pagar lo que falte.", "img": "img/paso4.svg", "alt": "Un calendario marcado en abril con un sobre."}
   ],
-  "nota": "Esta es una respuesta de ejemplo. Es información general, no consejo financiero personal."
+  "nota": "Esta es una respuesta de ejemplo para Estados Unidos. Es información general, no consejo de impuestos. Consulta a un preparador de impuestos."
 }
