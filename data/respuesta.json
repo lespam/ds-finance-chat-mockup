@@ -1,76 +1,159 @@
 {
   "pregunta": "¿Cuál forma uso para pagar mis impuestos, la 1099 o la W-2?",
-  "pasos": [
-    {
-      "titulo": "Paso 1: Ninguna sirve para pagar",
-      "texto": "La W-2 y la 1099 no son para pagar. Solo dicen cuánto dinero ganaste en el año.",
-      "img": "img/paso1.jpg",
-      "alt": "Una hoja de papel con una cantidad de dinero.",
-      "etiqueta": "Lo que ganaste"
-    },
-    {
-      "titulo": "Paso 3: En abril todos presentan la forma 1040",
-      "texto": "En abril se usa la forma 1040 para declarar tus ingresos y pagar lo que falte.",
-      "img": "img/paso4.jpg",
-      "alt": "Un calendario marcado en abril con un sobre.",
-      "etiqueta": "Abril: forma 1040"
-    }
-  ],
-  "nota": "Esta es una respuesta de ejemplo para Estados Unidos. Es información general, no consejo de impuestos. Consulta a un preparador de impuestos.",
-  "comparacion": {
-    "titulo": "Paso 2: Mira cuál es tu caso",
-    "tarjetas": [
+  "nota": "Respuesta de ejemplo para Estados Unidos. Es información general, no consejo de impuestos.",
+  "inicio": {
+    "mensajes": [
       {
-        "nombre": "Tengo un jefe",
-        "forma": "Forma W-2",
-        "img": "img/paso2.jpg",
-        "alt": "Trabajador que recibe su sueldo con los impuestos ya apartados.",
-        "filas": [
-          [
-            "🏢",
-            "Mi jefe me paga"
-          ],
-          [
-            "✂️",
-            "Mi jefe aparta los impuestos"
-          ],
-          [
-            "📬",
-            "Me llega en enero"
-          ]
-        ]
+        "texto": "Ninguna de las dos sirve para pagar. Solo dicen cuánto dinero ganaste.",
+        "img": "img/paso1.jpg",
+        "alt": "Persona pensando en el dinero que ganó.",
+        "etiqueta": "Lo que ganaste"
       },
       {
-        "nombre": "Trabajo por mi cuenta",
-        "forma": "Forma 1099",
-        "img": "img/paso3.jpg",
-        "alt": "Persona que aparta monedas para sus impuestos.",
-        "filas": [
-          [
-            "🧑‍🔧",
-            "Yo soy mi jefe"
-          ],
-          [
-            "🫙",
-            "Yo aparto los impuestos"
-          ],
-          [
-            "📬",
-            "Me llega en enero"
-          ]
-        ]
+        "texto": "Las dos se usan en abril, en la forma 1040."
       }
+    ],
+    "pregunta": "Para ayudarte mejor: ¿tú tienes jefe o trabajas por tu cuenta?",
+    "opciones": [
+      [
+        "Tengo jefe",
+        "jefe"
+      ],
+      [
+        "Trabajo por mi cuenta",
+        "propio"
+      ],
+      [
+        "Las dos cosas",
+        "ambos"
+      ]
     ]
   },
-  "pregunta_bot": "Para ayudarte mejor: ¿tú tienes jefe o trabajas por tu cuenta?",
-  "respuestas_rapidas": [
-    "Tengo jefe",
-    "Trabajo por mi cuenta",
-    "Las dos cosas"
-  ],
-  "sugerencias": [
-    "¿Cuánto debo apartar para impuestos?",
-    "¿Qué pasa si tengo las dos formas?",
-    "¿Cuándo debo presentar la forma 1040?"
-  ]
+  "nodos": {
+    "jefe": {
+      "mensajes": [
+        {
+          "texto": "Entonces recibes la forma W-2.",
+          "img": "img/paso2.jpg",
+          "alt": "Trabajador que recibe su sueldo con impuestos apartados.",
+          "etiqueta": "Forma W-2"
+        },
+        {
+          "texto": "Tu jefe ya apartó una parte de tu sueldo para los impuestos."
+        },
+        {
+          "texto": "La forma te llega en enero."
+        }
+      ],
+      "opciones": [
+        [
+          "¿Cuándo presento la forma 1040?",
+          "abril"
+        ],
+        [
+          "¿Y si trabajo por mi cuenta?",
+          "propio"
+        ]
+      ]
+    },
+    "propio": {
+      "mensajes": [
+        {
+          "texto": "Entonces recibes la forma 1099.",
+          "img": "img/paso3.jpg",
+          "alt": "Persona que aparta monedas para sus impuestos.",
+          "etiqueta": "Forma 1099"
+        },
+        {
+          "texto": "Nadie aparta impuestos por ti. Tú guardas una parte de cada pago."
+        },
+        {
+          "texto": "La forma te llega en enero."
+        }
+      ],
+      "opciones": [
+        [
+          "¿Cuánto debo apartar?",
+          "apartar"
+        ],
+        [
+          "¿Cuándo presento la forma 1040?",
+          "abril"
+        ]
+      ]
+    },
+    "ambos": {
+      "mensajes": [
+        {
+          "texto": "Entonces recibes las dos formas.",
+          "img": "img/paso4.jpg",
+          "alt": "Persona que envía sus papeles por correo en primavera.",
+          "etiqueta": "Forma 1040"
+        },
+        {
+          "texto": "Todo el dinero se anota junto en la forma 1040."
+        },
+        {
+          "texto": "Guarda una parte de lo que ganas por tu cuenta."
+        }
+      ],
+      "opciones": [
+        [
+          "¿Cuándo presento la forma 1040?",
+          "abril"
+        ],
+        [
+          "¿Cuánto debo apartar?",
+          "apartar"
+        ]
+      ]
+    },
+    "abril": {
+      "mensajes": [
+        {
+          "texto": "La forma 1040 se presenta en abril.",
+          "img": "img/paso4.jpg",
+          "alt": "Persona que envía un sobre en primavera.",
+          "etiqueta": "Abril"
+        },
+        {
+          "texto": "Ahí dices cuánto ganaste y pagas lo que falte."
+        }
+      ],
+      "opciones": [
+        [
+          "Tengo jefe",
+          "jefe"
+        ],
+        [
+          "Trabajo por mi cuenta",
+          "propio"
+        ]
+      ]
+    },
+    "apartar": {
+      "mensajes": [
+        {
+          "texto": "Esto depende de cuánto ganas. Un preparador de impuestos te puede decir la cantidad exacta."
+        },
+        {
+          "texto": "Una idea sencilla: separa una parte de cada pago en un frasco aparte.",
+          "img": "img/paso3.jpg",
+          "alt": "Persona que guarda monedas en un frasco.",
+          "etiqueta": "Un frasco para impuestos"
+        }
+      ],
+      "opciones": [
+        [
+          "Tengo jefe",
+          "jefe"
+        ],
+        [
+          "¿Cuándo presento la forma 1040?",
+          "abril"
+        ]
+      ]
+    }
+  },
+  "generico": "Esto es una maqueta. Toca una de las burbujas para seguir."
 }
