@@ -1,0 +1,9 @@
+{
+  "pregunta": "¿Cómo empiezo a ahorrar si gano poco?",
+  "pasos": [
+    {"titulo": "Paso 1: Mira a dónde va tu dinero", "texto": "Anota lo que entra y lo que sale durante una semana. No juzgues. Solo mira.", "img": "img/paso1.svg", "alt": "Una persona anota sus gastos en un cuaderno."},
+    {"titulo": "Paso 2: Guarda un poquito primero", "texto": "Separa una cantidad pequeña apenas recibas tu pago. Aunque sea poco, crea el hábito.", "img": "img/paso2.svg", "alt": "Una alcancía recibe una moneda."},
+    {"titulo": "Paso 3: Ponle un nombre a tu meta", "texto": "Un fondo de emergencia, un viaje, un estudio. Una meta con nombre es más fácil de cumplir.", "img": "img/paso3.svg", "alt": "Una flecha llega a una estrella."}
+  ],
+  "nota": "Esta es una respuesta de ejemplo. Es información general, no consejo financiero personal."
+}
