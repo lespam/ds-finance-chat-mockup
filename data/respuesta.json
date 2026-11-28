@@ -9,26 +9,68 @@
       "etiqueta": "Lo que ganaste"
     },
     {
-      "titulo": "Paso 2: ¿Tienes un jefe? Recibes la W-2",
-      "texto": "Con la W-2 eres empleado. Tu jefe ya separó parte de tu sueldo para impuestos.",
-      "img": "img/paso2.jpg",
-      "alt": "Un trabajador recibe su sueldo con una parte apartada.",
-      "etiqueta": "Sueldo con impuestos apartados"
-    },
-    {
-      "titulo": "Paso 3: ¿Trabajas por tu cuenta? Recibes la 1099",
-      "texto": "Con la 1099 nadie aparta impuestos por ti. Tú debes guardar una parte y pagarla.",
-      "img": "img/paso3.jpg",
-      "alt": "Una persona guarda monedas en un sobre para impuestos.",
-      "etiqueta": "Tú guardas para impuestos"
-    },
-    {
-      "titulo": "Paso 4: Todos presentan la forma 1040",
+      "titulo": "Paso 3: En abril todos presentan la forma 1040",
       "texto": "En abril se usa la forma 1040 para declarar tus ingresos y pagar lo que falte.",
       "img": "img/paso4.jpg",
       "alt": "Un calendario marcado en abril con un sobre.",
       "etiqueta": "Abril: forma 1040"
     }
   ],
-  "nota": "Esta es una respuesta de ejemplo para Estados Unidos. Es información general, no consejo de impuestos. Consulta a un preparador de impuestos."
+  "nota": "Esta es una respuesta de ejemplo para Estados Unidos. Es información general, no consejo de impuestos. Consulta a un preparador de impuestos.",
+  "comparacion": {
+    "titulo": "Paso 2: Mira cuál es tu caso",
+    "tarjetas": [
+      {
+        "nombre": "Tengo un jefe",
+        "forma": "Forma W-2",
+        "img": "img/paso2.jpg",
+        "alt": "Trabajador que recibe su sueldo con los impuestos ya apartados.",
+        "filas": [
+          [
+            "🏢",
+            "Mi jefe me paga"
+          ],
+          [
+            "✂️",
+            "Mi jefe aparta los impuestos"
+          ],
+          [
+            "📬",
+            "Me llega en enero"
+          ]
+        ]
+      },
+      {
+        "nombre": "Trabajo por mi cuenta",
+        "forma": "Forma 1099",
+        "img": "img/paso3.jpg",
+        "alt": "Persona que aparta monedas para sus impuestos.",
+        "filas": [
+          [
+            "🧑‍🔧",
+            "Yo soy mi jefe"
+          ],
+          [
+            "🫙",
+            "Yo aparto los impuestos"
+          ],
+          [
+            "📬",
+            "Me llega en enero"
+          ]
+        ]
+      }
+    ]
+  },
+  "pregunta_bot": "Para ayudarte mejor: ¿tú tienes jefe o trabajas por tu cuenta?",
+  "respuestas_rapidas": [
+    "Tengo jefe",
+    "Trabajo por mi cuenta",
+    "Las dos cosas"
+  ],
+  "sugerencias": [
+    "¿Cuánto debo apartar para impuestos?",
+    "¿Qué pasa si tengo las dos formas?",
+    "¿Cuándo debo presentar la forma 1040?"
+  ]
 }

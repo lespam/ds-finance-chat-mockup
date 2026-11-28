@@ -26,7 +26,7 @@ h1{font-size:2rem;margin:0 0 6px}.sub{margin:0;opacity:.85}
 .note{font-size:.9rem;opacity:.9;border-left:6px solid var(--accent);padding-left:12px}
 form{display:flex;gap:8px;width:100%;max-width:760px;background:var(--card);border:3px solid var(--line);border-radius:36px;padding:8px}
 body.chatting form{position:sticky;bottom:8px;order:3}
-body.chatting #home,body.chatting .chips{display:none}
+body.chatting #home,body.chatting #chips{display:none}
 input{flex:1;min-width:0;font:inherit;padding:10px 16px;border:0;background:transparent;color:var(--ink)}
 input:focus{outline:none}
 form:focus-within{border-color:var(--accent)}
@@ -37,3 +37,10 @@ button{font:inherit;font-weight:700;padding:10px 22px;border-radius:28px;border:
 :focus-visible{outline:4px solid #ff9f1c;outline-offset:2px}
 @media(max-width:800px){aside{position:fixed;inset:0 auto 0 0;z-index:5;transform:translateX(-100%);transition:transform .2s}aside.open{transform:none}#menu{display:block;background:var(--card);color:var(--ink);border:3px solid var(--line)}h1{font-size:1.6rem}}
 @media(prefers-reduced-motion:reduce){aside{transition:none}}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{border:3px solid var(--line);border-radius:20px;padding:12px;background:var(--bg)}
+.card img{width:100%;height:auto;border-radius:12px;display:block}
+.card h3{font-size:1.15rem;margin:.5rem 0 0}.forma{margin:0 0 .4rem;font-weight:700;color:var(--accent);font-size:1.3rem}
+.card ul{list-style:none;margin:0;padding:0}.card li{padding:8px 0;border-top:2px dashed var(--line);font-size:1.05rem}.card li span{font-size:1.5rem;margin-right:6px}
+.botq{margin:18px 0}.chips.left{justify-content:flex-start;margin-top:8px}.more{margin:14px 0 0;opacity:.8;font-size:.9rem}.chip.alt{font-size:.9rem}
+@media(max-width:560px){.cards{grid-template-columns:1fr}}
