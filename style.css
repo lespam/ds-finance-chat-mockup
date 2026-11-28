@@ -59,3 +59,4 @@ button{font:inherit;font-weight:700;padding:10px 22px;border-radius:28px;border:
 @keyframes b{50%{transform:translateY(-6px);opacity:.5}}
 @media(prefers-reduced-motion:reduce){.dots i{animation:none}}
 #log>*{scroll-margin-bottom:110px}
+.msg.wide{max-width:100%;width:100%}.msg.wide .bub{flex:1}.bub .cards{margin:8px 0}.bub .cards .card{background:var(--bg)}

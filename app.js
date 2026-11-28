@@ -7,8 +7,10 @@ const log=()=>$('#log');
 function userMsg(t){log().insertAdjacentHTML('beforeend',`<div class="msg user">${esc(t)}</div>`);scroll()}
 function scroll(){const l=log().lastElementChild;if(l)l.scrollIntoView({block:'end',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
 function botMsg(m){
+  const cards=m.tarjetas?`<div class="cards">`+m.tarjetas.map(t=>`<article class="card"><img src="${esc(t.img)}" alt="${esc(t.alt)}"><h3>${esc(t.nombre)}</h3><p class="forma">${esc(t.forma)}</p><ul>`+t.filas.map(f=>`<li><span aria-hidden="true">${f[0]}</span> ${esc(f[1])}</li>`).join('')+`</ul></article>`).join('')+`</div>`:'';
+  const voz=m.tarjetas?m.texto+'. '+m.tarjetas.map(t=>t.nombre+': '+t.forma+'. '+t.filas.map(f=>f[1]).join('. ')).join('. '):m.texto;
   const img=m.img?`<figure><img src="${esc(m.img)}" alt="${esc(m.alt||'')}"><figcaption>${esc(m.etiqueta||'')}</figcaption></figure>`:'';
-  log().insertAdjacentHTML('beforeend',`<div class="msg bot"><span class="av" aria-hidden="true">$</span><div class="bub">${img}<p>${esc(m.texto)}</p><button type="button" class="listen" data-t="${esc(m.texto)}" aria-label="Escuchar este mensaje">🔊</button></div></div>`);scroll();
+  log().insertAdjacentHTML('beforeend',`<div class="msg bot${m.tarjetas?' wide':''}"><span class="av" aria-hidden="true">$</span><div class="bub">${img}<p>${esc(m.texto)}</p>${cards}<button type="button" class="listen" data-t="${esc(voz)}" aria-label="Escuchar este mensaje">🔊</button></div></div>`);scroll();
 }
 async function bot(nodo){
   busy=true;

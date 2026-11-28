@@ -11,6 +11,51 @@
       },
       {
         "texto": "Las dos se usan en abril, en la forma 1040."
+      },
+      {
+        "texto": "Mira la diferencia:",
+        "tarjetas": [
+          {
+            "nombre": "Tengo un jefe",
+            "forma": "Forma W-2",
+            "img": "img/paso2.jpg",
+            "alt": "Trabajador que recibe su sueldo con los impuestos ya apartados.",
+            "filas": [
+              [
+                "🏢",
+                "Mi jefe me paga"
+              ],
+              [
+                "✂️",
+                "Mi jefe aparta los impuestos"
+              ],
+              [
+                "📬",
+                "Me llega en enero"
+              ]
+            ]
+          },
+          {
+            "nombre": "Trabajo por mi cuenta",
+            "forma": "Forma 1099",
+            "img": "img/paso3.jpg",
+            "alt": "Persona que aparta monedas para sus impuestos.",
+            "filas": [
+              [
+                "🧑‍🔧",
+                "Yo soy mi jefe"
+              ],
+              [
+                "🫙",
+                "Yo aparto los impuestos"
+              ],
+              [
+                "📬",
+                "Me llega en enero"
+              ]
+            ]
+          }
+        ]
       }
     ],
     "pregunta": "Para ayudarte mejor: ¿tú tienes jefe o trabajas por tu cuenta?",
