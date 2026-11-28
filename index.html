@@ -3,22 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pregunta sobre dinero · Mockup</title>
+<title>Dollar Scholars · Pregunta sobre dinero</title>
 <!-- © 2026 Les (lespam). Todos los derechos reservados. -->
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#chat">Ir al chat</a>
-<header><h1>Dollar Scholars · Pregunta sobre dinero</h1><p class="tag">Maqueta de prueba. No es un chat real.</p></header>
-<main id="chat" aria-live="polite">
-  <div class="msg user" id="userMsg" hidden></div>
-  <div id="answer"></div>
-</main>
-<form id="form">
-  <label for="q" class="sr">Escribe tu pregunta</label>
-  <input id="q" autocomplete="off" placeholder="Escribe tu pregunta sobre dinero…">
-  <button type="submit">Preguntar</button>
-</form>
+<a class="skip" href="#main">Ir al contenido</a>
+<div class="app">
+  <aside id="side" aria-label="Menú">
+    <div class="brand"><span class="logo" aria-hidden="true">$</span> Dollar Scholars</div>
+    <nav>
+      <button class="nav on" id="newChat">✏️ Nuevo chat</button>
+      <button class="nav" disabled>📚 Temas</button>
+      <button class="nav" disabled>🖼️ Imágenes</button>
+      <button class="nav" disabled>🔊 Escuchar</button>
+      <button class="nav" disabled>⚙️ Ajustes</button>
+    </nav>
+    <h2 class="sec">Preguntas recientes</h2>
+    <ul class="recent"><li>¿1099 o W-2?</li><li>¿Qué es un fondo de emergencia?</li><li>¿Cómo leo mi estado de cuenta?</li></ul>
+    <p class="mock">Maqueta de prueba. No es un chat real.</p>
+  </aside>
+  <main id="main">
+    <button id="menu" aria-controls="side" aria-expanded="false">☰ Menú</button>
+    <section id="home">
+      <h1>¿Qué quieres aprender sobre dinero?</h1>
+      <p class="sub">Respuestas cortas, con dibujos. Para todas las personas.</p>
+    </section>
+    <section id="chat" aria-live="polite">
+      <div class="msg user" id="userMsg" hidden></div>
+      <div id="answer"></div>
+    </section>
+    <form id="form">
+      <label for="q" class="sr">Escribe tu pregunta</label>
+      <input id="q" autocomplete="off" placeholder="Pregúntame algo sobre dinero…">
+      <button type="submit">Preguntar</button>
+    </form>
+    <div class="chips" id="chips" role="group" aria-label="Preguntas de ejemplo"></div>
+  </main>
+</div>
 <script src="app.js"></script>
 </body>
 </html>
