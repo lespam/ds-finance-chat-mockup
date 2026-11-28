@@ -6,3 +6,7 @@ Derechos reservados. Ver `LICENSE`.
 
 - Respuesta de ejemplo: `data/respuesta.json` (reemplazar por la de Les).
 - Imágenes: `img/` (ahora son marcadores SVG; se cambian por ilustraciones finales).
+
+## Objetivo
+Buscador/chat de educación financiera para todo el público, de todas las edades y con discapacidad intelectual.
+Principios (lectura fácil): frases cortas, una idea por paso, imagen + texto, botón para escuchar, texto grande y alto contraste.
